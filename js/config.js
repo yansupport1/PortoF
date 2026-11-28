@@ -23,14 +23,14 @@ const PROJECTS = [
     url: "https://yannatz.my.id",
     desc: "Website portfolio pribadi ini: karya, sertifikat, kontak, dan beberapa interaksi kecil. Dibuat dengan HTML, CSS, dan JavaScript tanpa framework.",
     tech: ["HTML", "CSS", "JavaScript"]
-  }
+  },
   {
-  name: "AM Preset Finder ",
+    name: "AM Preset Finder",
     cat: "Web",
     domain: "amfin.my.id",
     url: "https://amfin.my.id",
-    desc: "Website Am Preset Finder: adalah web yang di rancang untuk mencari preset di tiktok dengan simple dan cepat.",
-    tech: ["HTML", "CSS", "Ts"]
+    desc: "Website untuk mencari preset di TikTok dengan simpel dan cepat.",
+    tech: ["HTML", "CSS", "TypeScript"]
   }
 ];
 
