@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yan Portofolio</title>
+<meta name="description" content="Portfolio pribadi Yan, pelajar yang suka coding dan tournament Epep.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<link rel="stylesheet" href="css/style.css">
+<noscript><style>#intro{display:none}.in{animation:none!important}</style></noscript>
+</head>
+<body>
+<div id="intro" data-s="1" role="status" aria-label="Memuat halaman">
+ <div class="pt"></div><div class="pb"></div>
+ <div class="seam" aria-hidden="true"></div>
+ <div class="st s1" aria-hidden="true"><div class="iw"><span class="il" style="--i:0">Y</span><span class="il" style="--i:1">a</span><span class="il" style="--i:2">n</span><span class="il ac" style="--i:3">.</span></div></div>
+ <div class="st s2" aria-hidden="true"><span class="w" style="--i:0">Pelajar</span><span class="w" style="--i:1">Coding</span><span class="w ac" style="--i:2">Tournament Epep</span></div>
+ <div class="st s3" aria-hidden="true"><div class="code g"><pre id="typed"></pre></div></div>
+ <div class="st s4" aria-hidden="true"><p class="wel">Selamat datang</p></div>
+ <div class="foot" aria-hidden="true"><span id="pct">0%</span><div class="ibar"><i></i></div></div>
+ <button class="btn sm" id="skip" type="button">Lewati</button>
+</div>
+<div class="noise deco" aria-hidden="true"></div>
+<div id="prog" role="progressbar" aria-label="Posisi halaman" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+
+<header class="top">
+ <div class="wrap">
+  <div class="bar g">
+   <a class="logo" href="#beranda" aria-label="Yan, ke beranda">Yan</a>
+   <nav class="dk" aria-label="Navigasi utama" id="navd"></nav>
+   <div class="tools">
+    <div class="swatches" role="radiogroup" aria-label="Warna aksen" id="sws"></div>
+    <button class="btn ib" id="bFocus" aria-pressed="false" aria-label="Mode fokus"><i data-lucide="focus"></i></button>
+    <button class="btn ib" id="bReset" aria-label="Kembalikan pengaturan awal"><i data-lucide="rotate-ccw"></i></button>
+   </div>
+  </div>
+ </div>
+</header>
+<nav class="mb g" aria-label="Navigasi mobile" id="navm"></nav>
+
+<main>
+<div class="wrap" id="domain" hidden>
+ <div class="g pad">
+  <p><b>Ini bukan alamat aslinya.</b> <span class="mut">Kamu membuka salinan di <span id="hostn"></span>. Situs asli Yan ada di yannatz.my.id.</span></p>
+  <a class="btn pri sm" href="https://yannatz.my.id" target="_blank" rel="noopener"><i data-lucide="external-link"></i>Buka situs asli</a>
+ </div>
+</div>
+
+<section id="beranda" data-nav="beranda"><div class="wrap hero">
+ <div>
+  <p class="stat g in" style="display:inline-flex">Pelajar</p>
+  <h1 class="big in d2" aria-label="Yan">Yan<i>.</i></h1>
+ </div>
+ <div class="in d3">
+  <p class="lead">Pelajar yang suka coding dan ikut tournament Epep. Di sini ada karya, sertifikat, dan beberapa hal kecil yang bisa dicoba.</p>
+  <div class="row">
+   <a class="btn pri" href="#karya"><i data-lucide="layout-grid"></i>Lihat karya</a>
+   <a class="btn" href="#kontak"><i data-lucide="mail"></i>Hubungi saya</a>
+  </div>
+ </div>
+</div></section>
+
+<section id="tentang" data-nav="tentang"><div class="wrap">
+ <div class="head rv"><h2>Tentang saya</h2><p class="mut" style="max-width:52ch">Waktu luang saya habis untuk dua hal: menulis kode dan latihan untuk tournament Epep. Saya juga pernah melaporkan celah keamanan dan mendapat apresiasi dari NASA dan detikcom.</p></div>
+ <div class="grid2">
+  <div class="g pad rv tilt">
+   <div class="sub"><i data-lucide="sparkles"></i>Fakta singkat</div>
+   <ul class="facts">
+    <li><i data-lucide="user-round"></i><span><b>Nama</b><span class="mut">Yan</span></span></li>
+    <li><i data-lucide="code-2"></i><span><b>Hobi</b><span class="mut">Coding dan mengikuti tournament Epep</span></span></li>
+    <li><i data-lucide="utensils"></i><span><b>Makanan favorit</b><span class="mut">Nasi goreng dan mie ayam</span></span></li>
+    <li><i data-lucide="graduation-cap"></i><span><b>Status</b><span class="mut">Pelajar</span></span></li>
+   </ul>
+   <hr style="border:0;border-top:1px solid var(--line);margin:1.2rem 0">
+   <div class="sub"><i data-lucide="smile"></i>Fun facts</div>
+   <p class="mut" id="nathBox">Nath, pacar Yan.</p>
+   <div style="margin-top:1rem;display:flex;gap:.6rem;align-items:flex-start">
+    <button class="btn sm" id="bFact"><i data-lucide="shuffle"></i>Acak fakta</button>
+    <p id="factOut" class="live" aria-live="polite" style="padding-top:.5rem">Tekan tombol untuk melihat satu fakta.</p>
+   </div>
+  </div>
+  <div class="g pad rv tilt">
+   <div class="sub"><i data-lucide="wrench"></i>Keterampilan</div>
+   
+   <div class="chips" id="skills"></div>
+   <hr style="border:0;border-top:1px solid var(--line);margin:1rem 0">
+   <div class="sub"><i data-lucide="book-open"></i>Sekarang saya sedang belajar</div>
+   <div class="chips" id="learn"></div>
+     </div>
+ </div>
+
+ <div class="lab" style="margin-top:1.25rem">
+  <div class="g pad rv tilt">
+   <div class="sub"><i data-lucide="timer"></i>Waktu fokus</div>
+   <label for="tmDur">Durasi</label>
+   <select id="tmDur" style="margin-bottom:.4rem"><option value="15">15 menit</option><option value="25" selected>25 menit</option><option value="45">45 menit</option></select>
+   <div class="timer" id="tmOut" role="timer" aria-live="off">25:00</div>
+   <div class="track"><i id="tmBar"></i></div>
+   <div class="row"><button class="btn pri sm" id="tmGo"><i data-lucide="play"></i><span>Mulai</span></button><button class="btn sm" id="tmRs"><i data-lucide="rotate-ccw"></i>Reset</button></div>
+   <p class="live mut" id="tmMsg" aria-live="polite"></p>
+  </div>
+  <div class="g pad rv tilt">
+   <div class="sub"><i data-lucide="music"></i>Soundtrack belajar</div>
+   <p class="mut">Nada sintetis lembut yang dibuat langsung di browser. Tidak diputar sebelum kamu menekan tombol.</p>
+   <label for="trSel" style="margin-top:.8rem">Pilih suasana</label>
+   <select id="trSel"><option value="0">Tenang</option><option value="1">Cerah</option></select>
+   <div class="row" style="margin-top:.8rem"><button class="btn sm" id="trGo" aria-pressed="false"><i data-lucide="play"></i><span>Putar</span></button></div>
+   <p class="live mut" id="trMsg" aria-live="polite"></p>
+  </div>
+  <div class="g pad rv tilt">
+   <div class="sub"><i data-lucide="braces"></i>Tantangan coding</div>
+   <p id="qQ" style="font-weight:600"></p>
+   <div class="opts" id="qO"></div>
+   <p class="live" id="qF" aria-live="polite"></p>
+   <button class="btn sm" id="qN"><i data-lucide="skip-forward"></i>Soal lain</button>
+  </div>
+  <div class="g pad rv tilt">
+   <div class="sub"><i data-lucide="zap"></i>Uji refleks</div>
+   <p class="mut" style="margin-bottom:.8rem">Tekan Mulai, tunggu kotak berubah hijau, lalu tekan secepatnya (atau tekan Spasi).</p>
+   <button class="padg" id="gPad" aria-live="polite">Tekan Mulai</button>
+   <div class="row" style="margin:.8rem 0"><button class="btn pri sm" id="gGo"><i data-lucide="play"></i>Mulai</button><button class="btn sm" id="gClr"><i data-lucide="trash-2"></i>Hapus skor</button></div>
+   <div class="sub" style="margin:0"><i data-lucide="trophy"></i>Skor terbaik di perangkat ini</div>
+   <div id="gSc"></div>
+  </div>
+ </div>
+</div></section>
+
+<section id="karya" data-nav="karya"><div class="wrap">
+ <div class="head rv"><h2>Karya</h2><p class="mut" style="max-width:52ch">Website yang sudah saya buat, lengkap dengan alamatnya.</p></div>
+ <div class="filters" role="group" aria-label="Filter kategori" id="flt"></div>
+ <div class="search"><i data-lucide="search"></i><label class="sr" for="q">Cari proyek</label><input id="q" type="search" placeholder="Cari nama atau teknologi"></div>
+ <div class="cards" id="cards" aria-live="polite"></div>
+</div></section>
+
+<section id="sertifikat" data-nav="sertifikat"><div class="wrap">
+ <div class="head rv"><h2>Sertifikat</h2><p class="mut" style="max-width:52ch">Apresiasi atas laporan celah keamanan yang pernah saya kirim. Klik foto untuk memperbesar.</p></div>
+ <div class="certs" id="certs"></div>
+</div></section>
+
+<section id="kontak" data-nav="kontak"><div class="wrap">
+ <div class="head rv"><h2>Kontak</h2><p class="mut" style="max-width:52ch">Tulis pesan atau hubungi lewat tautan di bawah.</p></div>
+ <div class="contact">
+  <div class="g pad rv">
+   <div class="sub"><i data-lucide="at-sign"></i>Email dan media sosial</div>
+   <p id="emTxt" class="mut"></p>
+   <div class="links" id="links"></div>
+  </div>
+  <form class="g pad rv" id="cf" novalidate>
+   <div class="sub"><i data-lucide="send"></i>Kirim pesan</div>
+   <p class="mut" style="margin-bottom:1rem">Pesan akan dibuka di aplikasi email kamu. Situs ini tidak menyimpan isi pesanmu.</p>
+   <div class="fields">
+    <div><label for="cn">Nama</label><input id="cn" autocomplete="name"><div class="err" id="cnE"></div></div>
+    <div><label for="ce">Email</label><input id="ce" type="email" autocomplete="email"><div class="err" id="ceE"></div></div>
+    <div><label for="cm">Pesan</label><textarea id="cm"></textarea><div class="err" id="cmE"></div></div>
+   </div>
+   <button class="btn pri" id="cb" style="margin-top:.6rem"><i data-lucide="check"></i><span>Kirim pesan</span></button>
+   <p class="live" id="cs" role="status" style="margin-top:.8rem"></p>
+  </form>
+  <div class="g pad rv span2" id="donasi"></div>
+ </div>
+</div></section>
+</main>
+
+<div class="wrap"><footer><span>Yan, <span id="yr"></span></span><button class="egg" id="egg" aria-label="Pesan tersembunyi untuk programmer">console.log("hai")</button></footer></div>
+
+<button class="btn pri ib" id="top" aria-label="Kembali ke atas"><i data-lucide="arrow-up"></i></button>
+<div id="toast" class="g" role="status" aria-live="polite"></div>
+
+<dialog id="dP" aria-labelledby="dPt"><div class="dh"><h3 id="dPt"></h3><button class="btn ib" data-x aria-label="Tutup detail proyek"><i data-lucide="x"></i></button></div><div class="db" id="dPb"></div></dialog>
+<dialog id="dZ" class="z" aria-labelledby="dZt"><div class="dh"><h3 id="dZt"></h3><button class="btn ib" data-x aria-label="Tutup tampilan besar"><i data-lucide="x"></i></button></div><div class="db"><img id="dZi" alt=""></div></dialog>
+<dialog id="dC" aria-labelledby="dCt"><div class="dh"><h3 id="dCt">Konfirmasi</h3></div><div class="db"><p id="dCm"></p><div class="row"><button class="btn pri" id="cOk">Ya, lanjutkan</button><button class="btn" id="cNo">Batal</button></div></div></dialog>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
